@@ -1,0 +1,42 @@
+# Core
+numpy
+opencv-python
+Pillow
+scipy
+tqdm
+matplotlib
+PyYAML
+
+# PyTorch stack. Install the CUDA build that matches your machine if pip picks CPU wheels.
+torch
+torchvision
+
+# LaMa / component-mask synthesis
+omegaconf==2.3.0
+kornia==0.5.0
+webdataset
+albumentations==0.5.2
+pytorch-lightning==1.9.5
+easydict
+imgaug
+imageio
+Shapely
+scikit-image
+scikit-learn
+threadpoolctl
+lazy_loader
+narwhals
+qudida
+
+# GroundingDINO / Grounded-SAM local replacement
+addict
+yapf
+timm
+transformers
+diffusers
+accelerate
+huggingface_hub
+pycocotools
+supervision
+termcolor
+safetensors
